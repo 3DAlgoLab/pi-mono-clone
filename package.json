@@ -1,0 +1,26 @@
+{
+  "name": "pi-mono-clone",
+  "version": "1.0.0",
+  "description": "Minimal Pi console chat app",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "test": "echo \"No tests\""
+  },
+  "keywords": ["pi", "ai", "chat"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "readline-sync": "^1.4.10",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@mariozechner/pi-agent-core": "0.57.1",
+    "@mariozechner/pi-ai": "0.57.1",
+    "@mariozechner/pi-tui": "0.57.1"
+  }
+}
